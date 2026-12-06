@@ -1,1 +1,7 @@
+**Full Name:** Fateme Kamali
 
+**Student ID:** 14051480104
+
+**About Me:**
+
+My name is Fatemeh Kamali, and I currently work as a Product Designer. I am interested in programming and digital product design. I have studied Python and have experience in Front-End development using technologies such as JavaScript, React.js, HTML, CSS, and Tailwind CSS. My high school academic background was in Mathematics and Physics.
